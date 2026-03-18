@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Panel - Cajero</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<div class="container">
+  <h1 id="bienvenida"></h1>
+
+  <p>Saldo actual: $<span id="saldo"></span></p>
+
+  <input type="number" id="monto" placeholder="Ingrese monto">
+
+  <button id="btnDepositar" type="button">Depositar</button>
+  <button id="btnRetirar" type="button">Retirar</button>
+  <button id="btnLogout" type="button">Cerrar sesión</button>
+
+  <p id="mensajeOperacion" class="mensaje"></p>
+</div>
+
+<script src="js/panel.js"></script>
+</body>
+</html>
